@@ -15,7 +15,7 @@ test('finds an item after searching by name', async ({ page }) => {
 
   const firstResult = page.locator('[data-component-type="s-search-result"]').first();
   await expect(firstResult).toBeVisible();
-  const firstItemLink = firstResult.getByRole('link').first();
+  const firstItemLink = firstResult.getByRole('links').first();
   await expect(firstItemLink).toBeVisible();
   await expect(firstItemLink).toHaveAttribute('href', /\/(dp|sspa)\//);
 });
